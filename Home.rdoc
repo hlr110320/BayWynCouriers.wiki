@@ -1,9 +1,7 @@
 
 = Welcome to the BayWyn Couriers Wiki!
 
-https://user-images.githubusercontent.com/97290884/224571829-05faade5-d75e-4ab8-b654-ff13320bec2d.png
-
-
+https://user-images.githubusercontent.com/97290884/224577119-3da21b79-b95c-41c0-8591-b23d8919ad5a.png
 
 This project was created as part of a software engineering assignment.
 
