@@ -44,7 +44,7 @@ Blue: Clients.cs
 Green: Deliveries.cs
 Red: Reports.cs
 
-![bwcReqs](https://user-images.githubusercontent.com/97290884/224575719-b3aed0b9-196d-4376-b65f-0c2f1436c73e.jpg)
+![bwcReqs](https://user-images.githubusercontent.com/97290884/224575719-b3aed0b9-196d-4376-b65f-0c2f1436c73e.jpg
 
 
 = Project Management and SDLC
