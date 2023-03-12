@@ -33,6 +33,8 @@ Admin (Level 2): Near full access to the system.
 Logistics Coordinator (Level 3): Reduced access 
 Couriers (Level 4): Minimum access.
 
+The user access level is stored in the database and set in the User.cs file on login, which is accessed through logic to control and hide form objects.
+
 = Requirements
 
 An initial requirements analysis was carried out which allowed the assignment of user access levels for each requirement.
@@ -44,7 +46,7 @@ Blue: Clients.cs
 Green: Deliveries.cs
 Red: Reports.cs
 
-![bwcReqs](https://user-images.githubusercontent.com/97290884/224575719-b3aed0b9-196d-4376-b65f-0c2f1436c73e.jpg
+https://user-images.githubusercontent.com/97290884/224575719-b3aed0b9-196d-4376-b65f-0c2f1436c73e.jpg
 
 
 = Project Management and SDLC
