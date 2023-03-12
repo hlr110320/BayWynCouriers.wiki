@@ -1,3 +1,5 @@
+
+<img width="76" alt="BWCLOGO" src="https://user-images.githubusercontent.com/97290884/224571829-05faade5-d75e-4ab8-b654-ff13320bec2d.png">
 = Welcome to the BayWyn Couriers Wiki!
 
 
@@ -6,16 +8,84 @@
 
 This project was created as part of a software engineering assignment.
 
-((*Introduction*))
+= ((*Introduction*))
 
 BayWyn Couriers is a new courier company based in North Wales who require development of a bespoke system to manage deliveries. The company has a small team of 3 core staff who are concerned with running and administering of the business. The deliveries are undertaken by a team of 10 courier who are supplied via agency. BayWyn Couriers will initially be covering the Conwy County area with the aim of expanding in the future and therefore requiring more couriers and staff.
 
-((*Purpose*))
+= ((*Purpose*))
 
 The purpose of the courier management system is to provide a secure, robust system of managing clients, contracts and deliveries. The system will provide the required tools to manage clients contracts, schedule and amend deliveries. A reporting feature will provide financial, assignment and performance reporting which will assist in the management of the business.
 
-((*Intended Audience*))
+= ((*Intended Audience*))
+
 * Developers and Testers
-This wiki provides information for Developers and Testers to understand the current and future requirements of the project to assist with further testing and development.
+This wiki provides information for Developers and Testers to understand the purpose of developing the system and what BayWyn Couriers want to achieve. The wiki provides an outline of the current requirements of the project which can be used when developing and testing the system. Information about how the project has been managed also provide history of the development so far.
+
+* BayWyn Couriers Staff
+Staff can understand the features of the system and how their requirements have been interpreted and introduced to the features of the system. This wiki provides additional project value for the owner by demonstrating the background of the development of the project.
 
 
+= ((*Project Management and SDLC*))
+The system has been developed using the AGILE methodology to ensure continuous development of the system a
+= ((*Users and Access Levels*))
+
+BayWyn Couriers have specified the users for the system and the permission levels (1-4) where 1 is the highest permission level.
+
+Owner/Manager (Level 1): The system is owned by the Owner/Manager of BayWyn Couriers who has ful
+System Users: Administrators: Has full privilege over the system's functions.
+
+= ((*Requirements*))
+
+= ((*Project Management and SDLC*))
+
+The system has been developed using the AGILE methodology based on the requirements analysis of BayWyn Couriers. AGILE has allowed flexibility in developing the project.
+
+((*= Development tools*))
+
+The system has been developed in the Microsoft Visual Studio 2022 using a Windows Forms Application written in C#. The application is linked to an MDB database developed using Microsoft Access. A GitHub repository was created to commit the project to.
+
+Fictional Test data has been used for the clients and couriers tables, which will be removed following the Beta.
+
+
+= ((*Technical Requirements*))
+
+
+((*= User Agreement*))
+
+Users of the BayWyn Couriers system agree to:
+(1) Only use the system for its intended purpose;
+(1) Only use the system using own login details;
+(2) Not intentionally cause harm to the system;
+(3) Not disclose login details to a third party;
+(4) Not record, copy or screen capture the system (unless for the purpose of testing or reporting faults - see Testing and Troubleshooting);
+(5) Not to disclose any information stored in the system to a third party;
+(6) Comply with the Computer Misuse Act, Data Protection and GDPR Acts;
+(7) Commit the project to the GitHub repository.
+
+= ((*Data Protection and Risk*))
+
+The risk in developing the project has been mitigated by using GitHub to commit the project. This has provided a backup for the project and allowed development and testing of features using branches to ensure the integrity of the main code is ensured.
+
+BayWyn Couriers and its users are legally obliged to comply with Data Protection Laws and regulations. In the event of a data breach whilst using the system, the Data Controller Officer must be contacted on dco@baywyncouriers.com
+
+((*= Accessibility*))
+
+The current version of the BayWyn Couriers system has not implemented accessibility features. This is advised for future development.
+
+= ((*Testing and Troubleshooting*))
+
+The system is still in Beta stage of development and not all program paths have been tested. It is reasonable to expect crashes, bugs and inoperability with the potential loss of data. Continued, 'real world typical use' testing in different environments is required to identify issues for further development. When using the system, it will be helpful for users to record bugs and document their own testing of the system to assist developers more quickly. A testing table template can be found below:
+
+
+
+
+
+
+
+
+
+
+
+((*= Feedback*))
+
+Feedback is welcome, whether its suggestions for features, user experience improvements or any questions. Please send them to bwc@systems.developers
