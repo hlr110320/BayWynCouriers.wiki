@@ -1,3 +1,21 @@
 = Welcome to the BayWyn Couriers Wiki!
 
+
+![BWC](https://user-images.githubusercontent.com/97290884/224570628-ff79f539-1beb-4896-b8af-63da67244e6c.JPG)
+
+
 This project was created as part of a software engineering assignment.
+
+((*Introduction*))
+
+BayWyn Couriers is a new courier company based in North Wales who require development of a bespoke system to manage deliveries. The company has a small team of 3 core staff who are concerned with running and administering of the business. The deliveries are undertaken by a team of 10 courier who are supplied via agency. BayWyn Couriers will initially be covering the Conwy County area with the aim of expanding in the future and therefore requiring more couriers and staff.
+
+((*Purpose*))
+
+The purpose of the courier management system is to provide a secure, robust system of managing clients, contracts and deliveries. The system will provide the required tools to manage clients contracts, schedule and amend deliveries. A reporting feature will provide financial, assignment and performance reporting which will assist in the management of the business.
+
+((*Intended Audience*))
+* Developers and Testers
+This wiki provides information for Developers and Testers to understand the current and future requirements of the project to assist with further testing and development.
+
+
